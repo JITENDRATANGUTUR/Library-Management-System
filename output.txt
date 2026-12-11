@@ -1,0 +1,8 @@
+Alice borrowed: Book: Python 101 by A. Rao (ID 1)
+Could not borrow: Item is not available
+Borrowing error: The maximum items you can borrow is reached
+Return error: Invalid Item: Item was not borrowed
+Book: Python 101 by A. Rao (ID 1) -> late fee for 3 days: Rs 6
+Magazine: Times of India, Issue: 123123 (ID 2) -> late fee for 3 days: Rs 3
+DVD: Avengers: Doomsday, Duration: 315 minutes (ID 3) -> late fee for 3 days: Rs 15
+Total items created: 3
